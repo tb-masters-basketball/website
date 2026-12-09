@@ -900,10 +900,13 @@ a.leader-card--hot:hover {
 .home__leaders { order: 4; margin-top: 24px; }
 .home__sponsors { order: 5; margin-top: 28px; }
 
-/* League news: one sentence in a card (news-card.html, `news` in _config.yml) */
+/* League news: one sentence (news-card.html, `news` in _config.yml), in the
+   Next game day panel's colours so it stands out */
 .news-card {
-  padding: 14px 16px;
-  border-left: 4px solid var(--mb-accent);
+  padding: 16px;
+  border-radius: 12px;
+  background: var(--mb-panel);
+  color: var(--mb-panel-text);
 }
 
 .news-card__label {
@@ -911,14 +914,14 @@ a.leader-card--hot:hover {
   font: 700 13px/normal var(--mb-font-body);
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--mb-muted);
+  color: var(--mb-panel-muted);
 }
 
 .news-card__text {
   margin: 4px 0 0;
   font-size: 16px;
   line-height: 1.45;
-  color: var(--mb-text);
+  color: var(--mb-panel-text);
 }
 
 /* Sponsors: logo and the league's thanks (sponsor-card.html) */
@@ -1074,7 +1077,7 @@ a.leader-card--hot:hover {
 
   .news-card {
     margin-bottom: 0;
-    padding: 16px 20px;
+    padding: 20px;
   }
 
   .news-card__text {

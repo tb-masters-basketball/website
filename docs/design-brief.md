@@ -361,7 +361,7 @@ and in both themes.
 
 `news` in `_config.yml` is one short sentence from the league (e.g. "The games
 on December 12 are cancelled."). When it is set, the home page opens with a
-**News** card (`news-card.html`: a small label and the sentence, an accent
-bar on the left): first on phones, at the top of the left column on desktop,
+**News** card (`news-card.html`: a small label and the sentence, in the Next
+game day panel's colours so it stands out): first on phones, at the top of the left column on desktop,
 as wide as the Standings card. Blank (`""`) shows nothing.
 
