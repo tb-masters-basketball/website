@@ -1,0 +1,43 @@
+game_id: "2026-12-05-g2"
+form: MBL-SS6
+source: MBL-PS1
+status: final
+home: bb
+away: fg
+teams:
+  bb:
+    players:
+      - {player: mike-z, num: 1, here: true, fouls: 3}
+      - {player: tom-m, num: 5, here: false}
+      - {player: colin-o, num: 8, here: true, ft: MX}
+      - {player: derek-o, num: 9, here: true, fouls: 1}
+      - {player: kris-l, num: 13, here: false}
+      - {player: mike-n, num: 15, here: true, fouls: 3}
+      - {player: matt-p, num: 17, here: false}
+      - {player: chris-u, num: 19, here: true, ft: X, fouls: 2}
+      - {player: mike-f, num: 22, here: true}
+      - {player: darryl-f, num: 23, here: true, tech: 1}
+      - {player: dino-b, num: 30, here: false}
+      - {player: matt-s, num: 45, here: false}
+  fg:
+    players:
+      - {player: adam-a, num: "00", here: true, ft: MMMX, fouls: 2}
+      - {player: dan-k, num: 7, here: true, ft: MM, fouls: 1}
+      - {player: esa-k, num: 11, here: false}
+      - {player: jesse-l, num: 17, here: true, fouls: 1}
+      - {player: albert-t, num: 18, here: true, ft: X, fouls: 1}
+      - {player: ryan-t, num: 3, here: true}
+      - {player: john-s, num: 21, here: false}
+      - {player: steve-r, num: 22, here: false}
+      - {player: jeff-l, num: 43, here: false}
+      - {player: mike-n2, num: 91, here: false}
+running:
+  bb: {2: 1, 4: 8, 6: 9, 8: 19, 10: 19, 12: 19, 14: 1, 17: 8, 19: 8, 21: 9, 23: 22, 25: 22, 27: 8, 29: 8, 31: 8, 33: 9, 35: 23, 37: 8, 39: 8, 42: 19, 44: 19, 46: 19, 48: 19}
+  fg: {2: "00", 4: "00", 6: 7, 8: 7, 10: 17, 12: 17, 14: 17, 16: 18, 19: 3, 22: "00", 24: "00", 26: "00", 28: 7, 30: 7, 32: 7, 34: 7, 36: 18, 39: 3, 42: "00", 44: "00", 46: 7, 48: 7, 50: 7, 52: 7, 55: 17, 57: 18, 60: 3, 63: "00", 65: "00", 67: 7, 69: 7, 71: 17, 73: 17, 75: 17, 78: 18, 80: 18}
+lines:
+  bb: [12, 25, 35, 48]
+  fg: [19, 39, 60, 80]
+boxes:
+  bb: {q1: 12, q2: 25, q3: 35, q4: 48, ot: null, final: 48}
+  fg: {q1: 19, q2: 39, q3: 60, q4: 80, ot: null, final: 80}
+checked_by: Kyle M.
