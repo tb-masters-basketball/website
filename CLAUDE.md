@@ -69,7 +69,8 @@ data/<season>/          source of truth, edited on the entry page (/enter/) or b
                         data/2026-27/ is the real season; data/sample-2026-27/ is fake data
 _config.yml             `sample_data: true` makes every page read the sample season (+ banner);
                         `preview_site: true` also builds a sample copy at /preview/ on every deploy;
-                        `score_sheet_links` (off) publishes score sheet photos; collections for the stubs
+                        `score_sheet_links` (off) publishes score sheet photos; `news` (one sentence: a card at the
+                        top of the home page, news-card.html; blank shows none); collections for the stubs
 scripts/build_stats.py  computes _data/computed/ (git-ignored) — never edit those files by hand
 scripts/sheet_rules.py  the score sheet rules: game file checks (with box paths) and per-player lines
 assets/js/sheet-rules.js  the same rules ported to JS for /enter/ (change the Python first, then this;

@@ -1,0 +1,9 @@
+{%- comment -%}
+  League news: one short sentence in a card (the top of the home page, from
+  `news` in _config.yml; a blank `news` shows nothing).
+  Usage: include news-card.html text=site.news
+{%- endcomment -%}
+<section class="card news-card" aria-labelledby="news-title">
+  <h2 class="news-card__label" id="news-title">News</h2>
+  <p class="news-card__text">{{ include.text | escape }}</p>
+</section>
