@@ -917,10 +917,11 @@ a.leader-card--hot:hover {
   color: var(--mb-panel-muted);
 }
 
+/* the sentence in the Next game day date's type (.next-game__date) */
 .news-card__text {
-  margin: 4px 0 0;
-  font-size: 16px;
-  line-height: 1.45;
+  margin: 2px 0 0;
+  font: 700 26px/1.15 var(--mb-font-display);
+  text-transform: uppercase;
   color: var(--mb-panel-text);
 }
 
@@ -1081,7 +1082,7 @@ a.leader-card--hot:hover {
   }
 
   .news-card__text {
-    font-size: 18px;
+    font-size: 30px;
   }
 
   /* across both columns, below them */
