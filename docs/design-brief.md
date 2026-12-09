@@ -357,3 +357,11 @@ Logos aren't links (the league's decision). The logo is the sponsor's own
 artwork, so its colours aren't `--mb-*` variables; it reads on the blue header
 and in both themes.
 
+### News
+
+`news` in `_config.yml` is one short sentence from the league (e.g. "The games
+on December 12 are cancelled."). When it is set, the home page opens with a
+**News** card (`news-card.html`: a small label and the sentence, an accent
+bar on the left): first on phones, at the top of the left column on desktop,
+as wide as the Standings card. Blank (`""`) shows nothing.
+

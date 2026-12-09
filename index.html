@@ -22,6 +22,11 @@ nav: home
 <div class="wrap home">
   <div class="home__col">
 
+    {%- assign news = site.news | strip %}
+    {%- if news != "" %}
+    {% include news-card.html text=news %}
+    {%- endif %}
+
     <section class="home__results" aria-labelledby="results-title">
       <div class="section-head">
         <h2 class="section-title" id="results-title">Latest results</h2>

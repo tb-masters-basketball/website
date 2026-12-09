@@ -893,11 +893,33 @@ a.leader-card--hot:hover {
   display: contents;
 }
 
+.news-card { order: 0; margin-bottom: 20px; }
 .home__results { order: 1; }
 .next-game { order: 2; }
 .home__standings { order: 3; margin-top: 24px; }
 .home__leaders { order: 4; margin-top: 24px; }
 .home__sponsors { order: 5; margin-top: 28px; }
+
+/* League news: one sentence in a card (news-card.html, `news` in _config.yml) */
+.news-card {
+  padding: 14px 16px;
+  border-left: 4px solid var(--mb-accent);
+}
+
+.news-card__label {
+  margin: 0;
+  font: 700 13px/normal var(--mb-font-body);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--mb-muted);
+}
+
+.news-card__text {
+  margin: 4px 0 0;
+  font-size: 16px;
+  line-height: 1.45;
+  color: var(--mb-text);
+}
 
 /* Sponsors: logo and the league's thanks (sponsor-card.html) */
 .sponsor-grid {
@@ -1048,6 +1070,15 @@ a.leader-card--hot:hover {
   .home__standings,
   .home__leaders {
     margin-top: 0;
+  }
+
+  .news-card {
+    margin-bottom: 0;
+    padding: 16px 20px;
+  }
+
+  .news-card__text {
+    font-size: 18px;
   }
 
   /* across both columns, below them */
