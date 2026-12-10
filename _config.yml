@@ -31,7 +31,7 @@ score_sheet_links: false
 # League news. A short sentence shown in a card at the top of the home page,
 # e.g. "The games on December 12 are cancelled." Leave it blank ("") and the
 # home page shows no news card.
-news: "The games on December 12 are cancelled."
+news: "The games on December 12 are on, at St. Ignatius High School."
 
 # Where the footer's "Contact the league" link goes: an email address
 # ("mailto:" is added if it's missing) or a form's web address.
