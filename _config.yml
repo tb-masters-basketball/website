@@ -36,7 +36,7 @@ news: "The games on December 12 are on, at St. Ignatius High School."
 # Where the footer's "Contact the league" link goes: an email address
 # ("mailto:" is added if it's missing) or a form's web address.
 # Leave it blank and the footer shows no contact link.
-contact_url: "mailto:mastersbasketballthunderbay@gmail.com"
+contact_url:
 
 # Where the league's files live on GitHub. The score-sheet entry page (/enter/)
 # lists and loads drafts and games from here, and its "Save to GitHub" button
