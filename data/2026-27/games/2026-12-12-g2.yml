@@ -1,0 +1,46 @@
+game_id: "2026-12-12-g2"
+form: MBL-SS6
+source: MBL-PS1
+status: final
+home: bb
+away: dn
+teams:
+  bb:
+    players:
+      - {player: mike-z, num: 1, here: true, fouls: 3}
+      - {player: tom-m, num: 5, here: false}
+      - {player: colin-o, num: 8, here: true}
+      - {player: derek-o, num: 9, here: true, fouls: 1}
+      - {player: kris-l, num: 13, here: false}
+      - {player: mike-n, num: 15, here: true, fouls: 1}
+      - {player: matt-p, num: 17, here: true, fouls: 4}
+      - {player: chris-u, num: 19, here: false}
+      - {player: mike-f, num: 22, here: true, fouls: 3}
+      - {player: darryl-f, num: 23, here: false}
+      - {player: dino-b, num: 30, here: true, fouls: 3}
+      - {player: matt-s, num: 45, here: true, ft: MMX, fouls: 2}
+  dn:
+    players:
+      - {player: john-c, num: 32, here: true, ft: MM, fouls: 3}
+      - {player: paul-n, num: 7, here: true, fouls: 2}
+      - {player: joe-d, num: 8, here: false}
+      - {player: tom-g, num: 23, here: true}
+      - {player: dave-v, num: 24, here: true}
+      - {player: greg-c, num: 30, here: false}
+      - {player: rod-m, num: 31, here: true, fouls: 1}
+      - {player: joe-c, num: 2, here: false}
+      - {player: ibrahim-d, num: 33, here: false}
+      - {player: doug-f, num: 34, here: false}
+      - {player: derek-l, num: 42, here: true, ft: MMMMMMXXX}
+      - {player: keith-h, num: 44, here: true, ft: X, fouls: 1}
+      - {player: clayton-e, num: 91, here: false}
+running:
+  bb: {2: 8, 4: 8, 6: 8, 8: 9, 10: 9, 12: 15, 14: 15, 17: 17, 19: 45, 21: 1, 23: 8, 25: 8, 28: 17, 30: 17, 32: 45, 35: 8, 37: 8, 39: 8, 41: 8, 43: 17, 45: 45, 47: 45, 49: 45, 51: 8, 53: 8, 56: 17, 59: 22, 61: 45}
+  dn: {2: 32, 4: 32, 6: 32, 8: 32, 10: 32, 12: 32, 14: 32, 16: 7, 18: 24, 20: 42, 22: 44, 24: 44, 26: 32, 28: 32, 30: 32, 32: 24, 35: 31, 37: 42, 39: 42, 42: 44, 44: 44, 46: 44, 49: 23, 51: 24, 53: 24, 56: 31, 58: 42, 60: 42, 62: 42, 64: 42, 66: 44, 68: 44, 70: 44, 72: 32, 74: 32, 76: 32, 78: 32, 80: 32, 82: 7, 84: 24, 86: 24, 89: 31, 91: 31, 93: 31, 95: 42, 97: 42}
+lines:
+  bb: [19, 32, 49, 61]
+  dn: [24, 46, 70, 97]
+boxes:
+  bb: {q1: 19, q2: 32, q3: 49, q4: 61, ot: null, final: 61}
+  dn: {q1: 24, q2: 46, q3: 70, q4: 97, ot: null, final: 97}
+checked_by: Kyle M.
