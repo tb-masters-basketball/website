@@ -1,0 +1,44 @@
+game_id: "2026-12-19-g2"
+form: MBL-SS6
+source: MBL-PS1
+status: draft
+home: hu
+away: nw
+teams:
+  hu:
+    players:
+      - {player: kevin-a, num: 0, here: true, fouls: 3}
+      - {player: kevin-r, num: 1, here: false}
+      - {player: ed-k, num: 5, here: true, fouls: 2}
+      - {player: hao-l, num: 7, here: true, fouls: 4}
+      - {player: martin-k, num: 8, here: false}
+      - {player: matthew-h, num: 15, here: false}
+      - {player: andrew-c, num: 16, here: false}
+      - {player: kyle-m, num: 17, here: true, fouls: 5}
+      - {player: jedd-w, num: 22, here: true, fouls: 3}
+      - {player: corey-b, num: 23, here: true, ft: X, fouls: 1}
+      - {player: rene-c, num: 39, here: true, fouls: 1}
+  nw:
+    players:
+      - {player: sam-e, num: 1, here: false}
+      - {player: herbie-b, num: 2, here: false}
+      - {player: mike-c, num: 3, here: false}
+      - {player: ryan-s, num: 4, here: true, ft: MM}
+      - {player: franco-v, num: 7, here: false}
+      - {player: darren-t, num: 8, here: false}
+      - {player: jared-r, num: 9, here: false}
+      - {player: steve-s, num: 11, here: false}
+      - {player: bernie-c, num: 13, here: true, ft: X, fouls: 1}
+      - {player: aaron-g, num: 21, here: true, ft: MX, fouls: 1}
+      - {player: fil-l, num: 22, here: true, ft: MMMMMXX}
+      - {player: andrew-h, num: 24, here: true, ft: MX}
+      - {player: mike-n3, num: 33, here: true, ft: MX}
+running:
+  hu: {3: 5, 5: 7, 7: 39, 9: 0, 12: 5, 15: 7, 17: 39, 20: 7, 23: 23, 25: 23, 27: 5, 29: 5, 31: 5, 34: 22, 36: 23, 38: 39}
+  nw: {3: 22, 5: 22, 7: 22, 10: 24, 12: 24, 14: 24, 16: 24, 18: 24, 20: 33, 22: 4, 24: 4, 26: 21, 29: 22, 31: 22, 33: 22, 36: 24, 38: 24, 40: 4, 42: 21, 44: 22, 46: 22, 48: 22, 50: 22, 52: 24, 54: 24, 56: 33, 58: 4, 60: 4, 62: 4, 65: 22, 67: 22, 69: 24}
+lines:
+  hu: [7, 17, 25, 38]
+  nw: [20, 38, 56, 69]
+boxes:
+  hu: {q1: 7, q2: 17, q3: 25, q4: 38, ot: null, final: 38}
+  nw: {q1: 20, q2: 38, q3: 56, q4: 69, ot: null, final: 69}
